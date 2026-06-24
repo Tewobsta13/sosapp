@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Tailwind v4: enable class-based dark mode via .dark */
+@custom-variant dark (&:where(.dark, .dark *));
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}

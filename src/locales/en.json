@@ -1,0 +1,22 @@
+{
+  "home": {
+    "subtitle": "I build scalable full-stack applications with React, Node.js, and modern web technologies."
+  },
+  "about": {
+    "subtitle": "Software Engineering student at Addis Ababa University passionate about full-stack development."
+  },
+  "cta": {
+    "viewProjects": "View Projects",
+    "contactMe": "Contact Me"
+  },
+  "contact": {
+    "sendMessage": "Send me a message"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact"
+  }
+}
+
